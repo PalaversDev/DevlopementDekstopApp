@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Threading.Tasks;
+using Palavers.Desktop.Ref;
 using Palavers.Desktop.Ref.Request;
 using RestSharp;
 

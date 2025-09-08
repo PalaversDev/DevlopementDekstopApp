@@ -2,6 +2,7 @@
 using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http.Connections.Client;
 using Microsoft.AspNetCore.SignalR.Client;
+using Palavers.Desktop.Ref;
 using Palavers.Desktop.Ref.DataBaseModels.RedisModels;
 
 namespace Palavers.Desktop.Service;
