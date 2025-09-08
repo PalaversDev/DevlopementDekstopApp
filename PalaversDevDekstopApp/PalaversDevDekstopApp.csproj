@@ -1,0 +1,40 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <Nullable>enable</Nullable>
+        <BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+        <RootNamespace>Palavers.Desktop</RootNamespace>
+        <Company>Palavers Dev</Company>
+        <Product>Palavers Dekstop App</Product>
+        <NeutralLanguage>en-150</NeutralLanguage>
+        <AssemblyName>Palavers Desktop</AssemblyName>
+        <Authors>Palavers Dev</Authors>
+        <Copyright>Palavers</Copyright>
+        <PackageProjectUrl>https://github.com/PalaversDev/DevlopementDekstopApp</PackageProjectUrl>
+        <PackageLicenseUrl>https://github.com/PalaversDev/DevlopementDekstopApp?tab=GPL-3.0-1-ov-file</PackageLicenseUrl>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Folder Include="Models\"/>
+        <AvaloniaResource Include="Assets\**"/>
+    </ItemGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="11.3.5"/>
+        <PackageReference Include="Avalonia.Desktop" Version="11.3.5"/>
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="11.3.5"/>
+        <PackageReference Include="Avalonia.Fonts.Inter" Version="11.3.5"/>
+        <!--Condition below is needed to remove Avalonia.Diagnostics package from build output in Release configuration.-->
+        <PackageReference Include="Avalonia.Diagnostics" Version="11.3.5">
+            <IncludeAssets Condition="'$(Configuration)' != 'Debug'">None</IncludeAssets>
+            <PrivateAssets Condition="'$(Configuration)' != 'Debug'">All</PrivateAssets>
+        </PackageReference>
+        <PackageReference Include="Avalonia.ReactiveUI" Version="11.3.5"/>
+        <PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="8.0.19" />
+        <PackageReference Include="RestSharp" Version="112.1.0" />
+        <PackageReference Include="System.Management" Version="9.0.8" />
+    </ItemGroup>
+</Project>
